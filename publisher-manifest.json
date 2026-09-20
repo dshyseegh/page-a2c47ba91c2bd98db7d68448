@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e12e185c2fb1e295dcb6c405",
+  "owner": "dshyseegh",
+  "repo": "page-a2c47ba91c2bd98db7d68448",
+  "title": "xip",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a2c47ba91c2bd98db7d68448",
+      "a": "xip",
+      "b": "稳定全球clash加速器",
+      "entity": "xip",
+      "brand": "xip",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f18d5ebfc64e6d84787b1dfa5699e771a2c00346f20581029ee78c1e89d5264c",
+      "content": {
+        "primary_entity": "xip",
+        "keyword1": "xip",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，xip 面向需要跨区域流畅访问的用户提供多档订阅方案，基础版、旗舰版与团队版分别对应 3 台、5 台和 20 台设备在线，月流量从 100GB 到 1000GB 逐级递增。旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持，适合对延迟敏感的使用场景；团队版提供 VIP 专属高带宽节点与企业定制路由，方便多人协作统一管理。按年付可节省两个月费用，客户端覆盖 Clash 等主流工具，导入订阅链接即可开始配置。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备规模",
+          "AI_HERO_INTRO": "xip 提供基础版、旗舰版与团队版三档海外加速订阅，流量与设备数量随版本提升，可依据日常在线设备数和流媒体、游戏需求选择合适套餐，按年付比按月付更划算。",
+          "AI_VISUAL_TITLE": "xip 三档订阅按需选",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付节省两个月费用",
+          "AI_HIGHLIGHT_3": "IPLC 专线优化游戏延迟",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "结合设备数量与流量需求挑选版本，能让订阅更贴合实际使用。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，多人共用可选团队版。",
+          "AI_FEATURE_TITLE_2": "按流量定套餐",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB、1000GB 三档流量，重度流媒体与下载建议旗舰版以上。",
+          "AI_FEATURE_TITLE_3": "按年付更省",
+          "AI_FEATURE_TEXT_3": "基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于省下两个月支出。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合单人或少量设备，旗舰版兼顾流量与游戏加速，团队版面向高带宽与多设备场景。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "在 Clash、Clash Meta 等客户端导入订阅链接即可使用，手机与桌面端可按系统选择对应版本。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "选套餐、查适配、导入订阅，三步完成配置。",
+          "AI_STEP_TITLE_1": "选择服务版本",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本，核对套餐支持的在线设备数是否够用。",
+          "AI_STEP_TITLE_3": "导入订阅链接",
+          "AI_STEP_TEXT_3": "按所选客户端文档的步骤添加订阅地址，完成后即可切换节点使用。",
+          "AI_CLOSING_TITLE": "选好版本即刻开始",
+          "AI_CLOSING_TEXT": "对照设备数与流量需求选定套餐，按客户端文档导入订阅即可使用 xip。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "可以。如果当前用量长期超出或不足，可联系服务方调整到更合适的档位，补差价或顺延周期以实际说明为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能在多少台设备上用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台同时在线，旗舰版 5 台，团队版 20 台。同时在线指同一时间保持连接，切换设备不影响总量。",
+          "AI_FAQ_QUESTION_3": "手机和电脑客户端一样吗？",
+          "AI_FAQ_ANSWER_3": "不一样。手机端、桌面端和路由器端各有适配的客户端，按设备类型下载对应版本，再导入同一份订阅信息。",
+          "AI_FAQ_QUESTION_4": "年付相比月付省多少？",
+          "AI_FAQ_ANSWER_4": "基础版年付 ¥150，相当于每月约 ¥12.5；旗舰版年付 ¥350，团队版年付 ¥850。长期使用年付摊薄成本更明显。",
+          "AI_FAQ_QUESTION_5": "流量用完了会怎样？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后连接会暂停，下个计费周期自动恢复。如需临时补充，可以联系服务方了解升级或加购方式。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vkcgh.cn",
+    "host": "vkcgh.cn"
+  },
+  "file_hashes": {
+    "index.html": "d325f1428b11d73d27e5087edbede905855d2e2bf39266799f7086ee1ef5c52f",
+    "sitemap.xml": "847984fd8fbc4f82fb1566bbcd4e2c4f93b93383cbf7fe30efda15c00c987008",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7d46bc5c6281c070c7b233d85e2b6139ee9418c857ca115fa3a70cf61337564b",
+    "robots.txt": "07e27af9178fb070f57cb3054b168818fe9f1f140be7272979872859b892fc16",
+    "2f4fd55c4b148c2222e0a83709b86c27.txt": "fe288344b2546b53ca0f2e05218d1ca4d2aaa75d066b0103e6c79bc451975bde"
+  },
+  "revision": "75c865294a3c1c633293e721f474016c2c95b21a992c96649e725215fd89fc64"
+}
